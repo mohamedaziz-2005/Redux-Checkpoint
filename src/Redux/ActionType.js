@@ -1,0 +1,3 @@
+export const ADDTASKS = 'ADDTASKS'
+export const HANDLEDONE = 'HANDLEDONE'
+export const HANDLEDELET = 'HANDLEDELET'
